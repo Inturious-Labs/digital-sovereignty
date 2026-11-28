@@ -8,11 +8,5 @@
   "buildCommand": "hugo --minify --gc",
   "outputDirectory": "public",
   "framework": "hugo",
-  "trailingSlash": true,
-  "crons": [
-    {
-      "path": "/api/rebuild/",
-      "schedule": "0 12 * * *"
-    }
-  ]
+  "trailingSlash": true
 }
